@@ -204,6 +204,18 @@ C.modifierMerge = {
 }
 
 -- ---------------------------------------------------------------------------
+-- Cmd+C/V/X/A in Resolve's dialogs (utilities/dialog_clipboard.lua)
+--
+-- Resolve's menu bar swallows these keys in the Colors picker and Save/Open
+-- panels. In those dialogs Hammerspoon does the copy/paste itself; everywhere
+-- else in Resolve the keys pass straight through.
+-- ---------------------------------------------------------------------------
+C.dialogClipboard = {
+    enabled   = true,
+    axTimeout = 0.3,   -- seconds to wait for Resolve when checking the focused field
+}
+
+-- ---------------------------------------------------------------------------
 -- Timing (seconds). AHK's own Sleep values are kept in the macro code; these
 -- are the Mac-only knobs.
 -- ---------------------------------------------------------------------------

@@ -26,6 +26,8 @@ require("utilities.clipboard").bind(everywhere)
 require("utilities.open_project_folder").bind(everywhere)
 -- Keyboard modifiers held while the mouse sends arrow keys (Option+mouse-Up).
 require("utilities.modifier_merge").start()
+-- Cmd+C/V/X/A in Resolve's Colors picker and Save/Open dialogs.
+require("utilities.dialog_clipboard").bind(bindings.group("ResolveDialogs", apps.resolveActive))
 -- (Explorer Focus / Win+Ctrl+Alt+Space intentionally not ported.)
 
 -- Macro layout switcher (Ctrl+Shift+Q) and plugin mode system (Ctrl+Alt+Q).

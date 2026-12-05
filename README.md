@@ -129,6 +129,8 @@ Ctrl and Option are stripped from the drag (`stripModifiers`), because Ctrl+clic
 | `Ctrl+Cmd+Option+Delete` | Free inactive memory with `purge`, the Mac stand-in for RAMMap `-Et` |
 | `Ctrl+Cmd+Option+Esc` (press twice) | Force-quit a frozen DaVinci Resolve (`pkill -9`). Mac-only addition for when a hung Resolve also freezes the mouse; the first press only arms it for 2 seconds, and unsaved work is lost. |
 
+**Copy/paste in Resolve's dialogs.** In Resolve's Colors picker and Save/Open dialogs, Resolve's own menu swallows `Cmd+C`, `Cmd+V`, `Cmd+X` and `Cmd+A`. While Resolve is in front, `utilities/dialog_clipboard.lua` catches those keys: in a dialog's text field it types the clipboard text in (paste) or reads the selected text out (copy, cut, select all); anywhere else they pass through to Resolve as normal. Set `config.dialogClipboard.enabled = false` to turn it off.
+
 **Open Project Folder** asks Resolve through its bundled `fuscript`, so it needs no Python. Projects made on Windows still store Windows paths (e.g. `D:/Work/...`). Map them with `config.openProjectFolder.pathMappings`.
 
 **Memory purge** needs root. To let it run without a password prompt, run this once in Terminal:
