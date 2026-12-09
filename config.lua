@@ -67,7 +67,7 @@ C.layouts = {
     None      = { pageKeys = {} },
 }
 
-C.pluginModes       = { "GregTextPlus", "WippZoom", "None" }
+C.pluginModes       = { "GregTextPlus", "WippZoom", "MultiTransform", "None" }
 C.defaultPluginMode = "GregTextPlus"
 
 -- ---------------------------------------------------------------------------
@@ -112,6 +112,20 @@ C.wippZoom = {
     swap         = { x = 2385, y = 590 },
     refreshSize  = { x = 2477, y = 428 },
     refreshSizeApplyOffsetX = 30,   -- second click lands this far right of refreshSize
+}
+
+-- Multi Transform buttons in the Inspector's "Quick" tab (measured on the Mac,
+-- Inspector docked on the right of the 2560x1440 screen).
+C.multiTransform = {
+    -- Tabs clicked first, so the buttons below are always on screen.
+    effectsTab = { x = 2314, y = 126 },  -- Inspector "Effects"
+    openFXTab  = { x = 2350, y = 169 },  -- "Open FX"
+    quickTab   = { x = 2374, y = 390 },  -- Multi Transform "Quick"
+    tabDelay   = 0,                      -- seconds after each tab click (raise to ~0.05 if a click misses)
+    copyBtoA = { x = 2324, y = 442 },   -- "Copy B to A"
+    swap     = { x = 2330, y = 467 },   -- "Swap A and B"
+    punchIn  = { x = 2340, y = 492 },   -- "Punch In  (B +0.1)"
+    punchOut = { x = 2342, y = 517 },   -- "Punch Out (B -0.1)"
 }
 
 C.caption = {

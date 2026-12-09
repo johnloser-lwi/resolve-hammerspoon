@@ -46,7 +46,7 @@ Picking a layout switches Resolve to that page (`Shift+4`…`8`; Fusion also sen
 
 ## Plugin Mode (`Ctrl+Alt+Q`)
 
-This is the same hold menu, for **GregTextPlus** (default), **WippZoom** and **None**. Only one plugin is active at a time because they share hotkeys.
+This is the same hold menu, for **GregTextPlus** (default), **WippZoom**, **MultiTransform** and **None**. Only one plugin is active at a time because they share hotkeys.
 
 ---
 
@@ -117,6 +117,17 @@ Ctrl and Option are stripped from the drag (`stripModifiers`), because Ctrl+clic
 | `Ctrl+Option+W` | Refresh size, increment up |
 | `Ctrl+Option+S` | Refresh size, increment down |
 
+## Multi Transform Plugin (`plugins/multitransform.lua`)
+
+The same keys as WippZoom. Each one first clicks Inspector → **Effects** → **Open FX** → Multi Transform's **Quick** tab, so the button is always on screen, then clicks the button and puts the cursor back. Positions are in `config.multiTransform`.
+
+| Shortcut | Action |
+|---|---|
+| `Ctrl+Option+A` | Copy B to A (refresh match) |
+| `Ctrl+Option+D` | Swap A and B |
+| `Ctrl+Option+W` | Punch In (B +0.1) |
+| `Ctrl+Option+S` | Punch Out (B -0.1) |
+
 ---
 
 ## Utilities (active in every app)
@@ -174,7 +185,7 @@ init.lua                  entry point (= ResolveMacros.ahk)
 config.lua                all settings
 lib/                      keys, mouse, app detection, #HotIf groups, menus, tooltip
 macros/                   macros.lua (layout switcher) + edit/fusion/caption/color/fairlight/delivery
-plugins/                  plugins.lua (plugin switcher) + gregtextplus/wippzoom
+plugins/                  plugins.lua (plugin switcher) + gregtextplus/wippzoom/multitransform
 utilities/                general, clipboard, open_project_folder, mouse_profile
 ```
 

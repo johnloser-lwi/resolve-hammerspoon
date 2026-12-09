@@ -1,6 +1,6 @@
 -- Plugin mode system (Ctrl+Alt+Q) — port of plugins/Plugins.ahk.
 --
--- WippZoom and GregTextPlus share hotkeys, so only one is active at a time.
+-- GregTextPlus, WippZoom and MultiTransform share hotkeys, so only one is active at a time.
 -- To add a plugin: create plugins/<name>.lua exporting `bind(group)`, add the
 -- name to config.pluginModes and register it in `setup`.
 local config   = require("config")
@@ -34,6 +34,7 @@ function P.setup()
 
     require("plugins.gregtextplus").bind(bindings.group("GregTextPlus", resolveIn("GregTextPlus")))
     require("plugins.wippzoom").bind(bindings.group("WippZoom", resolveIn("WippZoom")))
+    require("plugins.multitransform").bind(bindings.group("MultiTransform", resolveIn("MultiTransform")))
 end
 
 return P
